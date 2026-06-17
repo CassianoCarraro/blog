@@ -6,6 +6,10 @@ Welcome to my personal website where I share my thoughts and experiences about w
 
 ## Posts
 
+### 2026, Jun
+
+- [My Thoughts on DORA State of AI-Assisted Software Development 2025 Research](my-thoughts-on-dora-metrics-2025-research)
+
 ### 2026, Apr
 
 - [How I've been using Pareto's Principle to prioritize my efforts](paretos-principle)
